@@ -7,3 +7,7 @@ MRFUPS/MRNCPS
 reproductor independiente
 (NO TE ASUSTES! es 100% el codigo)
 Si te da un aviso de SmartScreen es por que el codigo es independiento
+
+
+
+credits for kevin macleod (incompetech.com) cc by 4.0
